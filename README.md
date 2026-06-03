@@ -1,3 +1,5 @@
+<img width="2685" height="1240" alt="download" src="https://github.com/user-attachments/assets/6d544a22-67f2-4452-8101-7c97b2c1a3cc" />
+
 # 🔬 AI-Powered Microplastic Detection & Quantification System
 
 > Automated detection, classification, and quantification of microplastic particles in microscope images using deep learning.
